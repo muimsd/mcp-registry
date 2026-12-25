@@ -1,0 +1,23 @@
+name: mapdove-remote
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: analytics
+  tags:
+    - analytics
+    - maps
+    - location-intelligence
+    - site-selection
+    - remote
+about:
+  title: MapDove
+  description: Places, brands and markets in 46 countries, with modeled foot traffic, trade areas, demographics and site selection. Read-only tools.
+  icon: https://www.google.com/s2/favicons?domain=mapdove.com&sz=64
+remote:
+  transport_type: streamable-http
+  url: https://api.mapdove.com/mcp
+oauth:
+  - provider: mapdove-remote
+    secret: mapdove-remote.personal_access_token
+    env: MAPDOVE_REMOTE_PERSONAL_ACCESS_TOKEN
